@@ -1,0 +1,13 @@
+/* Halaman profil */
+.tentang { color: #2a5862; font-weight: 700; font-size: 15px; }
+.sub { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 22px; margin: 8px 0 16px; }
+.kotak { background: #c6fec7; border: 1px solid #176632; border-radius: 10px; padding: 16px 24px; margin-bottom: 24px; font-size: 18px; }
+.kotak h3 { font-size: 18px; font-weight: 700; }
+.kotak p, .kotak ol { margin-bottom: 0; }
+
+/* Ukuran logo di navbar */
+.navbar img { width: 50px; height: 50px; object-fit: contain; }
+
+/* Banner hijau judul halaman */
+.banner { background: #176632; color: white; padding: 40px 0; }
+.banner h1 { font-weight: 800; }

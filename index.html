@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>profile-bumdes-cisantana</title>
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet" />
+    <!-- bootstrep -->
+    <link
+      rel="stylesheet"
+      href="./assets/bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/css/bootstrap.min.css" />
+    <!-- icon bootstrap -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <!-- fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+    <!-- custom css -->
+    <link rel="stylesheet" href="./css/custom.css" />
+  </head>
+  <body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <!-- Brand Logo & Name -->
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <div
+            class="bg-success bg-opacity-10 text-success rounded-circle d-flex align-items-center justify-content-center"
+            style="width: 42px; height: 42px">
+            <img src="./assets/img/logo-desa.png" alt="" />
+          </div>
+          <div>
+            <div class="brand-title">BUMDES CISANTANA</div>
+            <div class="brand-subtitle">Badan Usaha Milik Desa Cisantana</div>
+          </div>
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarBumdes">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <div class="collapse navbar-collapse" id="navbarBumdes">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./pages/profile.html">Profil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Unit Usaha</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href=""> Pemerintahan </a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="./pages/informasi.html"> Informasi </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- hero -->
+    <header class="hero-section">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-8">
+            <span class="hero-badge mb-3">Website Resmi BUMDES Cisantana</span>
+            <h1 class="hero-title mb-3">
+              Selamat Datang di <br />
+              BUMDES Desa Cisantana
+            </h1>
+            <p class="hero-desc mb-4">
+              Mewujudkan perekonomian desa yang mandiri, produktif, dan berdaya
+              saing melalui pengelolaan potensi alam dan pemberdayaan
+              masyarakat.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="d-flex flex-wrap gap-3 mb-4">
+              <a href="#profil" class="btn btn-hero-primary">
+                Jelajahi Profil <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+              <a href="#unit-usaha" class="btn btn-hero-outline">
+                Unit Usaha Kami
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- hero end -->
+
+    <!-- card -->
+    <section class="cards-wrapper">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div
+              class="feature-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="icon-box">
+                  <i class="bi bi-people"></i>
+                </div>
+                <h5>Profil Desa</h5>
+                <p>
+                  Mengenal sejarah, visi misi, dan potensi wilayah Desa
+                  Cisantana di kaki Gunung Ciremai.
+                </p>
+              </div>
+              <div>
+                <a href="#" class="card-link-more">
+                  Selengkapnya <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div
+              class="feature-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="icon-box">
+                  <i class="bi bi-diagram-3"></i>
+                </div>
+                <h5>Pemerintahan</h5>
+                <p>
+                  Struktur organisasi, jajaran pengurus, dan tata kelola BUMDES
+                  yang transparan serta akuntabel.
+                </p>
+              </div>
+              <div>
+                <a href="#" class="card-link-more">
+                  Selengkapnya <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div
+              class="feature-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="icon-box">
+                  <i class="bi bi-shop"></i>
+                </div>
+                <h5>Unit Usaha Desa</h5>
+                <p>
+                  Daftar unit usaha aktif, potensi ekonomi kreatif, agrowisata,
+                  dan kemitraan lokal.
+                </p>
+              </div>
+              <div>
+                <a href="#" class="card-link-more">
+                  Selengkapnya <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- card end -->
+
+    <!-- main -->
+    <section class="sambutan-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <!-- Kolom Foto Kepala Desa -->
+          <div class="col-md-5 col-lg-4">
+            <div class="portrait-frame">
+              <!-- Ganti src dengan foto resmi Kepala Desa Cisantana -->
+              <img
+                src="./assets/img/example.jpg"
+                alt="Kepala Desa Cisantana"
+                class="portrait-img" />
+              <span class="badge-top-left">Kepala Desa</span>
+              <span class="badge-bottom-left">
+                <i class="bi bi-geo-alt-fill text-success me-1"></i> Desa
+                Cisantana
+              </span>
+            </div>
+          </div>
+
+          <!-- Kolom Teks Sambutan -->
+          <div class="col-md-7 col-lg-8">
+            <span class="sambutan-pill mb-3"> Sambutan Kepala Desa </span>
+
+            <h2 class="sambutan-heading mb-4">
+              Bersinergi Membangun <br />
+              <span>Desa Yang Berkemajuan</span>
+            </h2>
+
+            <div class="quote-card mb-4">
+              <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-quote quote-icon"></i>
+                <p class="quote-text">
+                  "Selamat datang di website resmi desa. Kehadiran media
+                  informasi ini diharapkan menjadi sarana transparansi publik
+                  serta mempercepat pelayanan administrasi bagi seluruh lapisan
+                  masyarakat."
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="d-flex flex-wrap align-items-center justify-content-between gap-3">
+              <div class="d-flex align-items-center gap-3">
+                <div class="author-avatar">
+                  <i class="bi bi-person"></i>
+                </div>
+                <div>
+                  <div class="author-name">
+                    H. Ahmad Subarjo
+                    <i class="bi bi-patch-check-fill text-success fs-6"></i>
+                  </div>
+                  <div class="author-role">Kepala Desa Periode 2021 - 2027</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- main end -->
+
+    <!-- berita -->
+    <section class="berita-section">
+      <div class="container">
+        <!-- Section Header -->
+        <div
+          class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-4 pb-2">
+          <div>
+            <span class="kabar-badge mb-2">
+              <i class="bi bi-globe2"></i> Kabar BUMDES
+            </span>
+            <h2 class="berita-heading">Informasi BUMDES Terbaru</h2>
+          </div>
+          <a href="#" class="btn-lihat-semua">
+            Lihat Semua Berita <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- 3 News Cards Grid -->
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="news-card">
+              <div class="news-thumb-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80"
+                  alt="Pengumuman Kerja Bakti Warga" />
+                <span class="category-badge badge-pengumuman">Berita</span>
+              </div>
+              <div class="news-body">
+                <div class="news-date">
+                  <i class="bi bi-calendar3"></i> 09 Feb 2026
+                </div>
+                <h3 class="news-title">Pengumuman Kerja Bakti Warga</h3>
+                <p class="news-excerpt">
+                  Diberitahukan kepada seluruh warga bahwa akan dilaksanakan
+                  kegiatan kerja bakti dan gotong royong bersama untuk menjaga
+                  kebersihan lingkungan desa.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="news-card">
+              <div class="news-thumb-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+                  alt="Musyawarah Desa Bahas Rencana Pembangunan Tahun 2026" />
+                <span class="category-badge badge-berita">Berita</span>
+              </div>
+              <div class="news-body">
+                <div class="news-date">
+                  <i class="bi bi-calendar3"></i> 09 Feb 2026
+                </div>
+                <h3 class="news-title">
+                  Musyawarah Desa Bahas Rencana Pembangunan Tahun 2026
+                </h3>
+                <p class="news-excerpt">
+                  Pemerintah desa bersama pengurus BUMDES dan tokoh masyarakat
+                  melaksanakan musyawarah desa dalam rangka menyelaraskan
+                  program kerja dan pembangunan tahun berjalan.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-6 col-lg-4">
+            <article class="news-card">
+              <div class="news-thumb-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=900&q=80"
+                  alt="Posyandu Tingkatkan Pelayanan Kesehatan Ibu dan Anak" />
+                <span class="category-badge badge-berita">Berita</span>
+              </div>
+              <div class="news-body">
+                <div class="news-date">
+                  <i class="bi bi-calendar3"></i> 09 Feb 2026
+                </div>
+                <h3 class="news-title">
+                  Posyandu Tingkatkan Pelayanan Kesehatan Ibu dan Anak
+                </h3>
+                <p class="news-excerpt">
+                  Kegiatan posyandu rutin kembali dilaksanakan oleh kader
+                  kesehatan desa dengan fokus pada pemantauan tumbuh kembang
+                  balita serta edukasi gizi keluarga.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- berita end -->
+
+    <!-- unit usaha bumdes -->
+    <section class="py-5">
+      <div class="container">
+        <!-- Header Section -->
+        <div
+          class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-4 pb-2">
+          <div>
+            <span class="unit-badge mb-2">
+              <i class="bi bi-globe2"></i> Unit Usaha BUMDES
+            </span>
+            <h2 class="berita-heading">Unit Usaha BUMDES CISANTANA</h2>
+          </div>
+          <a href="#" class="btn-lihat-unit">
+            Lihat Semua Berita <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="row g-4">
+          <!-- Card 1: Agrowisata & Wisata Alam -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card unit-card h-100">
+              <div class="card-img-wrapper">
+                <span class="badge-unit">Unit Usaha</span>
+                <img
+                  src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80"
+                  class="card-img-top"
+                  alt="Agrowisata & Wisata Alam" />
+              </div>
+              <div class="card-body d-flex flex-column px-4 pb-4 pt-3">
+                <h5 class="card-title">Agrowisata & Wisata Alam</h5>
+                <p class="card-text mb-4">
+                  Pengelolaan kawasan wisata alam, bumi perkemahan, dan edukasi
+                  agrowisata berbasis potensi alam Desa Cisantana.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Pengelolaan Air Bersih -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card unit-card h-100">
+              <div class="card-img-wrapper">
+                <span class="badge-unit">Unit Usaha</span>
+                <img
+                  src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=80"
+                  class="card-img-top"
+                  alt="Pengelolaan Air Bersih" />
+              </div>
+              <div class="card-body d-flex flex-column px-4 pb-4 pt-3">
+                <h5 class="card-title">Pengelolaan Air Bersih (PAM Desa)</h5>
+                <p class="card-text mb-4">
+                  Penyediaan dan distribusi air bersih berkualitas untuk
+                  memenuhi kebutuhan rumah tangga warga dan usaha desa.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Toko Desa & UMKM Center -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <div class="card unit-card h-100">
+              <div class="card-img-wrapper">
+                <span class="badge-unit">Unit Usaha</span>
+                <img
+                  src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80"
+                  class="card-img-top"
+                  alt="Toko Desa & UMKM Center" />
+              </div>
+              <div class="card-body d-flex flex-column px-4 pb-4 pt-3">
+                <h5 class="card-title">Toko Desa & UMKM Center</h5>
+                <p class="card-text mb-4">
+                  Pemasaran produk unggulan UMKM, kebutuhan pokok, serta pupuk
+                  dan sarana produksi pertanian masyarakat.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- unit usaha bumdes end -->
+
+    <!-- footer -->
+    <footer class="footer-bumdes pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4 justify-content-between">
+          <div class="col-lg-4 col-md-6">
+            <div class="d-flex align-items-center mb-3">
+              <!-- Ganti src dengan logo desa Anda -->
+              <img src="assets/img/logo-desa.png" alt="" width="10%" />
+              <div>
+                <h5 class="text-white fw-bold mb-0">BUMDES Cisantana</h5>
+                <small class="text-secondary" style="font-size: 0.75rem"
+                  >Kabupaten Kuningan</small
+                >
+              </div>
+            </div>
+            <p class="text-secondary mb-4" style="line-height: 1.6">
+              Mewujudkan tata kelola pemerintahan desa yang transparan,
+              akuntabel, dan inovatif demi kesejahteraan masyarakat yang
+              berkelanjutan dan mandiri.
+            </p>
+            <!-- Ikon Media Sosial -->
+            <div class="d-flex gap-2">
+              <a href="#" class="social-btn" aria-label="Facebook"
+                ><i class="bi bi-facebook"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="Instagram"
+                ><i class="bi bi-instagram"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="YouTube"
+                ><i class="bi bi-youtube"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="WhatsApp"
+                ><i class="bi bi-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Kolom 2: Navigasi -->
+          <div class="col-lg-2 col-md-6">
+            <h6 class="footer-heading">Navigasi</h6>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#">Beranda</a></li>
+              <li><a href="#">Profil</a></li>
+              <li><a href="#">Unit Usaha</a></li>
+              <li><a href="#">Pemerintahan</a></li>
+              <li><a href="#">Informasi</a></li>
+              <li><a href="#">Kontak</a></li>
+            </ul>
+          </div>
+
+          <!-- Kolom 3: Kontak Kami -->
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-heading">Kontak Kami</h6>
+            <ul class="list-unstyled text-secondary">
+              <li class="d-flex mb-3">
+                <i
+                  class="bi bi-geo-alt-fill me-2 mt-1"
+                  style="color: var(--bumdes-accent)"></i>
+                <span
+                  >Jl. Raya Desa Pagaralam No. 12, Kec. Darma, Kab. Kuningan,
+                  Jawa Barat</span
+                >
+              </li>
+              <li class="d-flex mb-3">
+                <i
+                  class="bi bi-telephone-fill me-2"
+                  style="color: var(--bumdes-accent)"></i>
+                <span>(0232) 8765432 / 0812-3456-7890</span>
+              </li>
+              <li class="d-flex mb-3">
+                <i
+                  class="bi bi-envelope-fill me-2"
+                  style="color: var(--bumdes-accent)"></i>
+                <span>pemdes@desapagaralam.desa.id</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Kolom 4: Lokasi (Peta Embed) -->
+          <div class="col-lg-3 col-md-6">
+            <h6 class="footer-heading">Lokasi</h6>
+            <div class="map-container">
+              <!-- Ganti URL src iframe dengan kode embed Google Maps desa Anda -->
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.396988265575!2d108.44924757475773!3d-6.962408093038025!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f17e1598ec511%3A0xb9f0f7d1619fe5dd!2sBUMDES%20CISANTANA!5e0!3m2!1sid!2sid!4v1797340887548!5m2!1sid!2sid"
+                width="400"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin">
+                width="100%" height="140" style="border: 0; filter:
+                grayscale(20%) contrast(95%)" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Baris Copyright Bawah -->
+        <div
+          class="footer-bottom pt-4 mt-4 d-flex flex-column flex-md-row justify-content-between align-items-center">
+          <p class="mb-2 mb-md-0">
+            &copy; 2026 Pemerintah Desa Pagaralam. Hak Cipta Dilindungi.
+          </p>
+          <div>
+            <a href="#" class="text-decoration-none text-secondary me-3"
+              >Kebijakan Privasi</a
+            >
+            <a href="#" class="text-decoration-none text-secondary"
+              >Syarat & Ketentuan</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- custom js -->
+    <script src="./js/custom.js"></script>
+    <!-- bootstrep js -->
+    <script src="./assets/bootstrap-5.3.9-dist/bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
