@@ -1,0 +1,109 @@
+/* ==============================
+   HALAMAN PEMERINTAHAN
+============================== */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8faf8;
+}
+
+
+
+/* Gallery */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 30px 50px;
+}
+
+/* Kotak foto */
+.box {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+/* Gambar */
+.box img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+/* Nama jabatan */
+.box h5 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #198754;
+    transition: color 0.3s ease;
+}
+
+.box h4 {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    color: black;
+    transition: color 0.3s ease;
+}
+
+/* Efek ketika kursor diarahkan */
+.box:hover {
+    background-color: #198754;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.box:hover h5 {
+    color: #ffffff;
+}
+
+.box:hover img {
+    transform: scale(1.03);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .box img {
+        height: 220px;
+    }
+}
+
+/* Smartphone */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 22px;
+        margin-top: 30px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .box img {
+        height: 230px;
+    }
+}
